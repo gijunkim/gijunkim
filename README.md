@@ -12,6 +12,7 @@ Software engineer in New York (LSEG). Most of what lives here are small, opinion
 
 - [**aegis**](https://github.com/gijunkim/aegis): Native macOS overlay and `<10 ms` local decision engine for League of Legends ARAM: Mayhem (`Swift`)
 - [**BeatSend**](https://github.com/gijunkim/beat-send): A macOS CLI for producers to preview and deliver WAVs, stems, and license PDFs. [Try the offline demo](https://github.com/gijunkim/beat-send#try-the-demo) (`TypeScript`)
+- [**Wardrobe**](https://github.com/gijunkim/wardrobe): Private, local-first closet and virtual try-on studio with encrypted storage, inspired by [Thijs Simonian's wardrobe](https://github.com/tandpfun/wardrobe). [Try the offline demo](https://github.com/gijunkim/wardrobe#try-the-demo) (`React / Node`)
 - [**monarch-lens**](https://github.com/gijunkim/monarch-lens): Local-first MCP server over SQLCipher for read-only personal financial analytics (`Python`)
 
 ### Elsewhere
