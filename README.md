@@ -11,7 +11,7 @@ Software engineer in New York (LSEG). Most of what lives here are small, opinion
 ### Currently tinkering with
 
 - [**aegis**](https://github.com/gijunkim/aegis): Native macOS overlay and `<10 ms` local decision engine for League of Legends ARAM: Mayhem (`Swift`)
-- [**BeatSend**](https://github.com/gijunkim/beat-send) — A macOS CLI for producers to preview and deliver WAVs, stems, and license PDFs. [Try the offline demo](https://github.com/gijunkim/beat-send#try-the-demo) (`TypeScript`)
+- [**BeatSend**](https://github.com/gijunkim/beat-send): A macOS CLI for producers to preview and deliver WAVs, stems, and license PDFs. [Try the offline demo](https://github.com/gijunkim/beat-send#try-the-demo) (`TypeScript`)
 - [**monarch-lens**](https://github.com/gijunkim/monarch-lens): Local-first MCP server over SQLCipher for read-only personal financial analytics (`Python`)
 
 ### Elsewhere
